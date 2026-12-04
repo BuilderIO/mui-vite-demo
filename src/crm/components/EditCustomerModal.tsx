@@ -157,13 +157,13 @@ export default function EditCustomerModal({
         
         <Grid container spacing={3}>
           {/* Personal Information */}
-          <Grid item xs={12}>
+          <Grid size={{ xs: 12 }}>
             <Box sx={{ mb: 2 }}>
               <h3 style={{ margin: "16px 0 8px 0", fontSize: "1.1rem" }}>Personal Information</h3>
             </Box>
           </Grid>
           
-          <Grid item xs={12} sm={3}>
+          <Grid size={{ xs: 12, sm: 3 }}>
             <FormControl fullWidth size="small">
               <InputLabel>Title</InputLabel>
               <Select
@@ -180,7 +180,7 @@ export default function EditCustomerModal({
             </FormControl>
           </Grid>
           
-          <Grid item xs={12} sm={4.5}>
+          <Grid size={{ xs: 12, sm: 4.5 }}>
             <TextField
               fullWidth
               size="small"
@@ -191,7 +191,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={4.5}>
+          <Grid size={{ xs: 12, sm: 4.5 }}>
             <TextField
               fullWidth
               size="small"
@@ -202,7 +202,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={6}>
+          <Grid size={{ xs: 12, sm: 6 }}>
             <TextField
               fullWidth
               size="small"
@@ -214,7 +214,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={3}>
+          <Grid size={{ xs: 12, sm: 3 }}>
             <FormControl fullWidth size="small">
               <InputLabel>Gender</InputLabel>
               <Select
@@ -229,7 +229,7 @@ export default function EditCustomerModal({
             </FormControl>
           </Grid>
           
-          <Grid item xs={12} sm={3}>
+          <Grid size={{ xs: 12, sm: 3 }}>
             <TextField
               fullWidth
               size="small"
@@ -240,13 +240,13 @@ export default function EditCustomerModal({
           </Grid>
 
           {/* Address Information */}
-          <Grid item xs={12}>
+          <Grid size={{ xs: 12 }}>
             <Box sx={{ mb: 2, mt: 2 }}>
               <h3 style={{ margin: "16px 0 8px 0", fontSize: "1.1rem" }}>Address Information</h3>
             </Box>
           </Grid>
           
-          <Grid item xs={12} sm={3}>
+          <Grid size={{ xs: 12, sm: 3 }}>
             <TextField
               fullWidth
               size="small"
@@ -257,7 +257,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={9}>
+          <Grid size={{ xs: 12, sm: 9 }}>
             <TextField
               fullWidth
               size="small"
@@ -267,7 +267,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={4}>
+          <Grid size={{ xs: 12, sm: 4 }}>
             <TextField
               fullWidth
               size="small"
@@ -277,7 +277,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={3}>
+          <Grid size={{ xs: 12, sm: 3 }}>
             <TextField
               fullWidth
               size="small"
@@ -287,7 +287,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={3}>
+          <Grid size={{ xs: 12, sm: 3 }}>
             <TextField
               fullWidth
               size="small"
@@ -297,7 +297,7 @@ export default function EditCustomerModal({
             />
           </Grid>
           
-          <Grid item xs={12} sm={2}>
+          <Grid size={{ xs: 12, sm: 2 }}>
             <TextField
               fullWidth
               size="small"
